@@ -16,6 +16,6 @@
 		"tailwindcss": "*"
 	},
 	"dependencies": {
-		"html-minifier-terser": "^7.2.0"
+		"html-minifier-terser": "^8.0.0"
 	}
 }
